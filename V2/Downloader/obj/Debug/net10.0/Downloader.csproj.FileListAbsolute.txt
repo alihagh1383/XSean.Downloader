@@ -1,0 +1,14 @@
+/home/x/downloader.exe/Downloader.deps.json
+/home/x/downloader.exe/Downloader.dll
+/home/x/downloader.exe/Downloader.pdb
+/home/x/Downloader/bin/Debug/net10.0/Downloader.deps.json
+/home/x/Downloader/bin/Debug/net10.0/Downloader.dll
+/home/x/Downloader/bin/Debug/net10.0/Downloader.pdb
+/home/x/Downloader/obj/Debug/net10.0/Downloader.GeneratedMSBuildEditorConfig.editorconfig
+/home/x/Downloader/obj/Debug/net10.0/Downloader.AssemblyInfoInputs.cache
+/home/x/Downloader/obj/Debug/net10.0/Downloader.AssemblyInfo.cs
+/home/x/Downloader/obj/Debug/net10.0/Downloader.csproj.CoreCompileInputs.cache
+/home/x/Downloader/obj/Debug/net10.0/Downloader.dll
+/home/x/Downloader/obj/Debug/net10.0/refint/Downloader.dll
+/home/x/Downloader/obj/Debug/net10.0/Downloader.pdb
+/home/x/Downloader/obj/Debug/net10.0/ref/Downloader.dll
